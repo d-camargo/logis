@@ -8,3 +8,6 @@ site/
 /vrp_*_fix*.py
 /test_*_edit*.py
 /*.zip
+
+# zips de teste: local; vão para o release nightly (C66)
+dist/
